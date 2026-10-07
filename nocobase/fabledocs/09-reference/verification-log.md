@@ -4,6 +4,8 @@ Running log of what was actually inspected while authoring this curriculum. Anyt
 
 **Authoring date:** 2026-07-11. **Working tree:** branch `main`, HEAD `283c0a96c2` ("fix(app): isolate cache Redis configuration (#10065)"), clean status. **Environment:** Windows 11, Node v22.16.0 (checked via `node -e "console.log(process.version)"`).
 
+> **Status note (2026-10-06, frozen record).** The tables below are the 2026-07-11 authoring pass, kept as written. `283c0a96c2` is the **upstream NocoBase commit** the snapshot was taken from; it is not in this repository's history, which starts at a single snapshot commit — cite the snapshot, not that hash, when filing issues against this copy. A static re-check on 2026-10-06 (no installs, tests or servers) confirmed the anchors sampled from this table and the fast track still match: `Gateway` L98, `requestHandler` L413, `http.createServer` L772; `Application extends Koa` L222, `acl` getter L421, `loadCoreMigrations` L809, `upgrade` L1082, data-source middleware wiring L1332-L1340, `createMainDataSource` L1365; `PluginManager` L66 with `add`/`install`/`enable` at L370/L513/L556; ACL `getRole` L179, `can` L219, `middleware` L369; workflow `Dispatcher.trigger` L93, `saveEvent` L136, `triggerSync` L318; `MockServer` L82 and `createMockServer` L344. `packages/plugins/@nocobase` still holds 108 plugin directories.
+
 ## Commands run
 
 | Command | Result |

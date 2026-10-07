@@ -27,4 +27,4 @@ All commands read from [package.json](../../package.json) scripts and repo confi
 | Docker | `docker-compose up` with root [docker-compose.yml](../../docker-compose.yml) | container start runs upgrade |
 | Docs site | `yarn docs <cmd>` | separate workspace under `docs/` |
 
-**Verified during authoring** (the only executed environment checks): `node --version` → v22.16.0; `git log` → HEAD `283c0a96c2`; directory listings and file reads per the [verification log](verification-log.md).
+**Verified during authoring** (the only executed environment checks): `node --version` → v22.16.0; `git log` → HEAD `283c0a96c2` (the upstream commit the snapshot was taken from; this repository's own history is a single snapshot commit); directory listings and file reads per the [verification log](verification-log.md).
